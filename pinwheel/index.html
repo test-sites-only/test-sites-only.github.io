@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | OKAPI Studio for Graphic Design</title>
+  <meta name="description" content="OKAPI is an independent graphic design studio making identities, signage, books and the occasional plush toy.">
+  <link rel="stylesheet" href="css/okapi.css">
+  <script src="js/okapi.js" defer></script>
+</head>
+<body class="o-page o-page--home">
+
+  <header class="o-header">
+    <nav class="o-header__menu" aria-label="Main">
+      <ul class="o-menu">
+        <li class="o-menu__item"><a href="#">Work</a><span class="o-badge o-badge--hot">New</span></li>
+        <li class="o-menu__item"><a href="#">Brand Kit</a></li>
+        <li class="o-menu__item"><a href="#">Studio</a></li>
+        <li class="o-menu__item"><a href="#">Clients</a></li>
+        <li class="o-menu__item"><a href="#">Objects</a><span class="o-badge o-badge--ink">New</span></li>
+        <li class="o-menu__item"><a href="#">Talks</a></li>
+        <li class="o-menu__item"><a href="#">Teaching</a></li>
+        <li class="o-menu__item"><a href="#">Notebook</a></li>
+      </ul>
+    </nav>
+
+    <a class="o-header__logo o-logo" href="#" aria-label="OKAPI Studio home">
+      <span class="o-logo__word">OKAPI</span>
+    </a>
+
+    <div class="o-header__tools">
+      <span class="o-pill o-pill--live" data-live><span class="o-pill__dot"></span><span data-live-count>4</span> projects on the wall</span>
+      <a class="o-pill" href="#">Start a project</a>
+      <a class="o-pill" href="#">Client area</a>
+      <button class="o-pill o-pill--icon" type="button" aria-label="Search" data-search-toggle>
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a class="o-pill o-pill--ink" href="#">Bag (<span data-bag>0</span>)</a>
+    </div>
+
+    <form class="o-search" data-search hidden role="search">
+      <input class="o-search__input" type="search" placeholder="Search projects, objects, notes…" aria-label="Search">
+      <button class="o-pill o-pill--ink" type="submit">Find</button>
+    </form>
+  </header>
+
+  <nav class="o-jump" data-jump aria-label="On this page">
+    <a class="o-jump__link" href="#work">Selected Work</a>
+    <a class="o-jump__link" href="#brand-kit">Brand Kit</a>
+    <a class="o-jump__link" href="#objects">Objects</a>
+    <a class="o-jump__link" href="#identities">Identities</a>
+    <a class="o-jump__link" href="#pricing">Pricing</a>
+  </nav>
+
+  <main>
+
+    <!-- Selected work slideshow -->
+    <section class="o-section o-section--work" id="work">
+      <div class="o-show" data-show>
+        <figure class="o-show__slide is-on" data-slide data-title="Cycle Network Wayfinding">
+          <img src="images/cyclists_from_above.jpg" alt="Cyclists on a pale ramp seen from above">
+        </figure>
+        <figure class="o-show__slide" data-slide data-title="Boxwell Self-Storage Identity">
+          <img src="images/red_storage_containers.jpg" alt="Red storage containers with white roller doors">
+        </figure>
+        <figure class="o-show__slide" data-slide data-title="Detour! Roadworks Campaign">
+          <img src="images/construction_signs_orange.jpg" alt="Orange diamond roadwork signs on a city street">
+        </figure>
+        <figure class="o-show__slide" data-slide data-title="Lumen Line Station Signage">
+          <img src="images/yellow_number_five_sign.jpg" alt="A big black 5 on a yellow sign in a tiled station">
+        </figure>
+
+        <div class="o-show__bar">
+          <div class="o-show__label">
+            <span data-show-title>Cycle Network Wayfinding</span>
+            <a class="o-pill o-pill--soft" href="#">See case</a>
+          </div>
+          <ol class="o-show__dots">
+            <li><button class="o-dot is-on" type="button" data-go="0">1</button></li>
+            <li><button class="o-dot" type="button" data-go="1">2</button></li>
+            <li><button class="o-dot" type="button" data-go="2">3</button></li>
+            <li><button class="o-dot" type="button" data-go="3">4</button></li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="o-notes" data-notes>
+        <article class="o-note">
+          <img class="o-note__thumb" src="images/colour_chart_slides.jpg" alt="">
+          <div>
+            <p>New in the shop: SWATCH YEAR, a calendar of 365 colours we mixed for clients and never used.</p>
+            <a class="o-tag" href="#">OKAPI Objects</a>
+          </div>
+          <button class="o-note__x" type="button" aria-label="Dismiss" data-note-x>×</button>
+        </article>
+        <article class="o-note">
+          <svg class="o-note__thumb" viewBox="0 0 80 80" aria-hidden="true">
+            <rect width="80" height="80" rx="10" fill="#1b1b1b"/>
+            <path d="M18 54 34 22l10 20 6-10 12 22Z" fill="#8fd3ff"/>
+            <circle cx="58" cy="24" r="6" fill="#ffd84d"/>
+          </svg>
+          <div>
+            <p>We are hiring a junior designer for two days a week. Bring a sketchbook, not a slide deck.</p>
+            <a class="o-tag" href="#">Open position</a>
+          </div>
+          <button class="o-note__x" type="button" aria-label="Dismiss" data-note-x>×</button>
+        </article>
+      </aside>
+    </section>
+
+    <!-- Brand Kit -->
+    <section class="o-section o-section--kit" id="brand-kit">
+      <h2 class="o-display">Small teams deserve<br>real logos too</h2>
+      <div class="o-copy">
+        <p>Not every project needs a six-month identity process. Brand Kit is our self-serve starter: pick a word mark, a colour pair and a grid, and we send back a tidy folder with your logo, letterhead and social templates within a week.</p>
+        <p>Everything in the kit is drawn by the same people who draw our big identities. It just skips the meetings.</p>
+        <p>Outgrow it? We will take it from there and charge you only the difference ;)</p>
+      </div>
+      <figure class="o-meme">
+        <img src="images/film_camera_green_table.jpg" alt="A vintage film camera on a green picnic table">
+        <figcaption class="o-meme__cap">our art director still shoots<br>every mood board on film</figcaption>
+      </figure>
+      <a class="o-ticker-btn" href="#"><span class="o-ticker-btn__run">Build a kit ✳ Build a kit ✳ Build a kit ✳ Build a kit ✳</span></a>
+    </section>
+
+    <!-- Objects -->
+    <section class="o-section o-section--objects" id="objects">
+      <header class="o-section__head">
+        <h2 class="o-title">OKAPI Objects</h2>
+        <svg class="o-friends" viewBox="0 0 180 90" aria-hidden="true">
+          <g class="o-friends__a">
+            <path d="M14 70 40 14l26 56Z" fill="#8fd3ff" stroke="#1b1b1b" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="34" cy="50" r="2.6"/><circle cx="46" cy="50" r="2.6"/>
+            <path d="M34 59q6 4 12 0" fill="none" stroke="#1b1b1b" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <g class="o-friends__b">
+            <rect x="96" y="22" width="56" height="50" rx="8" fill="#ffd84d" stroke="#1b1b1b" stroke-width="2.5"/>
+            <circle cx="114" cy="44" r="3"/><circle cx="134" cy="44" r="3"/>
+            <path d="M114 56h20" stroke="#1b1b1b" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M152 40l14-12M152 52l16 4" stroke="#1b1b1b" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </header>
+      <ul class="o-products">
+        <li class="o-product"><a href="#">
+          <div class="o-product__img"><img src="images/yellow_octopus_toys_shelves.jpg" alt="Yellow plush octopus toys on white shelves"></div>
+          <p class="o-product__name">Otto the Studio Octopus (plush)</p><p class="o-product__price">29 CHF</p></a></li>
+        <li class="o-product"><a href="#">
+          <div class="o-product__img"><img src="images/plastic_cup_green_table.jpg" alt="A plastic cup with ice on a green table"></div>
+          <p class="o-product__name">Grid Pint Cup (reusable)</p><p class="o-product__price">9 CHF</p></a></li>
+        <li class="o-product"><a href="#">
+          <div class="o-product__img"><img src="images/tarp_bags_on_rack.jpg" alt="Tarp bags hanging on a metal rack"></div>
+          <p class="o-product__name">Portfolio Tote, tarp</p><p class="o-product__price">84 CHF</p></a></li>
+      </ul>
+      <a class="o-pill o-pill--hot o-pill--mid" href="#">All objects</a>
+    </section>
+
+    <!-- Identities carousel -->
+    <section class="o-section o-section--ids" id="identities">
+      <h2 class="o-title">Identities we drew</h2>
+      <div class="o-ids" data-ids>
+        <div class="o-ids__tabs" role="tablist">
+          <button class="o-ids__tab" type="button" data-id="0">Halvard</button>
+          <button class="o-ids__tab is-on" type="button" data-id="1">Brisk</button>
+          <button class="o-ids__tab" type="button" data-id="2">Mirela</button>
+          <button class="o-ids__tab" type="button" data-id="3">TOLLGATE</button>
+          <button class="o-ids__tab" type="button" data-id="4">Nook</button>
+        </div>
+        <div class="o-ids__track" data-ids-track>
+          <div class="o-ids__card o-ids__card--a"><span>Halvard</span><em>Concert hall, 2025</em></div>
+          <div class="o-ids__card o-ids__card--b"><span>Brisk</span><em>Bike courier co-op, 2024</em></div>
+          <div class="o-ids__card o-ids__card--c"><span>Mirela</span><em>Perfume house, 2024</em></div>
+          <div class="o-ids__card o-ids__card--d"><span>TOLLGATE</span><em>Motorway services, 2023</em></div>
+          <div class="o-ids__card o-ids__card--e"><span>Nook</span><em>Children's bookshop, 2022</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="o-section o-section--pricing" id="pricing">
+      <h2 class="o-title">Honest project pricing</h2>
+      <div class="o-copy">
+        <p>We quote every job on two numbers: how many things we design, and how many people will sign them off. More deciders means more rounds, and we would rather say that up front than bill it later.</p>
+        <p>Cultural organisations, schools and non-profits get a fixed reduced day rate. Just ask.</p>
+      </div>
+      <ul class="o-duo">
+        <li class="o-duo__item"><a href="#"><div class="o-duo__img"><img src="images/pedestrian_crossing_sign.jpg" alt="A pedestrian-crossing sign against a pale sky"></div>
+          <p class="o-duo__label">How do we put a quote together?</p></a></li>
+        <li class="o-duo__item"><a href="#"><div class="o-duo__img"><img src="images/dog_with_flag_parade.jpg" alt="A curly dog in a yellow jersey walking in a street parade"></div>
+          <p class="o-duo__label">Day rates for culture &amp; non-profits</p></a></li>
+      </ul>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="o-section o-section--letter">
+      <div class="o-copy">
+        <p>Scrolled all the way? Then you have earned the Pinboard, our monthly email of work in progress.</p>
+        <p>Sketches, studio trips, books we are reading, and one honest post-mortem of a project that went sideways.</p>
+      </div>
+      <form class="o-signup" data-signup>
+        <input class="o-signup__input" type="email" placeholder="Email address*" required aria-label="Email">
+        <button class="o-signup__go" type="submit">Pin me</button>
+        <p class="o-signup__ok" data-signup-ok hidden>Done! The next Pinboard will find you.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="o-footer">
+    <p class="o-footer__copy">© 2013–2026 OKAPI Studio for Graphic Design. All stripes reserved.</p>
+    <ul class="o-footer__links">
+      <li><a class="o-pill o-pill--paper" href="#">FAQ</a></li>
+      <li><a class="o-pill o-pill--paper" href="#">Contact</a></li>
+      <li><a class="o-pill o-pill--paper" href="#">Terms of work</a></li>
+      <li><a class="o-pill o-pill--paper" href="#">Shop terms</a></li>
+      <li><a class="o-pill o-pill--paper" href="#">Privacy</a></li>
+      <li><a class="o-pill o-pill--paper" href="#">Imprint</a></li>
+    </ul>
+  </footer>
+
+  <div class="o-consent" data-consent>
+    <p>This site keeps two tiny cookies: one for your bag, one for the client area login. No tracking, no ads.</p>
+    <div class="o-consent__row">
+      <a class="o-pill o-pill--paper" href="#">Why?</a>
+      <button class="o-pill o-pill--ink" type="button" data-consent-ok>OK, close</button>
+    </div>
+  </div>
+
+</body>
+</html>

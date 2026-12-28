@@ -1,0 +1,17 @@
+@font-face {
+	font-family: 'InterTight';
+	src: url('../fonts/inter-tight-var.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'InterTight';
+	src: url('../fonts/inter-tight-italic-var.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: italic;
+	font-display: swap;
+}
+/* symbols missing from the latin subset (Google Fonts, text= subset) */
+@font-face{font-family:"InterTight";src:url("../fonts/inter-tight-symbols-219021922198.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap;unicode-range:U+2190, U+2192, U+2198}
+@font-face{font-family:"InterTight";src:url("../fonts/inter-tight-symbols-219021922198.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+2190, U+2192, U+2198}

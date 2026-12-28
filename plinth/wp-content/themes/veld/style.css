@@ -1,0 +1,108 @@
+/*
+Theme Name: VEL
+Author: Studio Pallet
+Description: Custom theme for VEL Office for Architecture.
+Version: 1.4.2
+Text Domain: veld
+*/
+
+@font-face { font-family: "Unbounded"; src: url("../../../fonts/unbounded-800-logo.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("../../../fonts/hanken-400.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+/* --- Reset --- */
+html { box-sizing: border-box; -webkit-text-size-adjust: 100%; }
+*, *::before, *::after { box-sizing: inherit; }
+body { margin: 0; background: var(--wp--preset--color--black); color: var(--wp--preset--color--white); font-family: "Hanken Grotesk", Arial, sans-serif; font-size: 12px; line-height: 1.2; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; height: auto; }
+button, input { font: inherit; color: inherit; background: none; border: 0; padding: 0; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+.inter-700 { font-weight: 700; }
+.center { text-align: center; }
+
+/* --- Header --- */
+.site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: flex-start; height: 47px; padding: 0 15px; mix-blend-mode: difference; }
+.custom-logo-link { margin-top: 28px; }
+.custom-logo { display: block; font-family: "Unbounded", sans-serif; font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: .02em; color: #fff; }
+.nav-primary, .nav-secondary { margin-top: 34px; }
+.nav-primary { margin-left: 30px; }
+.nav-secondary { margin-left: auto; }
+.menu { display: flex; gap: 30px; }
+.nav-link { font-size: 12px; }
+.nav-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.menu-language { position: relative; }
+.language-list { position: absolute; right: 0; top: 18px; display: grid; gap: 4px; font-weight: 700; text-align: right; }
+
+/* --- Site recording player --- */
+.site-recording { display: flex; align-items: stretch; margin: 7px 0 0 90px; height: 40px; }
+.site-recording__title { width: 160px; padding-top: 16px; font-size: 12px; line-height: 1; }
+.site-recording__play { width: 40px; padding: 0 0 0 7px; border-left: 1px solid #fff; display: flex; align-items: flex-start; padding-top: 2px; }
+.site-recording__play .icon-pause { display: none; }
+.site-recording.is-playing .icon-play { display: none; }
+.site-recording.is-playing .icon-pause { display: inline; }
+.site-recording__timeline { position: relative; width: 82px; border-right: 1px solid #fff; cursor: pointer; }
+.site-recording__progress { position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: #fff; }
+.site-recording__time { padding: 28px 0 0 9px; width: 80px; }
+
+/* --- Intro + index (large type) --- */
+.home-intro, .project-index { padding: 0 15px; font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -.01em; }
+.home-intro { padding-top: 96px; max-width: 1440px; }
+.project-index { padding-top: 120px; padding-bottom: 150px; }
+.project-index a:hover { color: var(--wp--preset--color--stone); }
+
+/* --- Work slider --- */
+.work-slider { position: relative; padding: 0 15px 50px; }
+.work-slider__counter { text-align: right; font-size: 16px; padding-bottom: 20px; }
+.slider { position: relative; height: 470px; overflow: hidden; }
+.slider-wrapper { position: absolute; top: 0; left: 50%; display: flex; align-items: center; gap: 412px; height: 100%; transition: transform .7s cubic-bezier(.25,.8,.25,1); }
+.slider-slide { flex: 0 0 380px; height: 260px; display: flex; align-items: center; justify-content: center; }
+.slider-slide img { max-width: 380px; max-height: 260px; width: auto; height: auto; box-shadow: 0 0 0 1px rgba(255,255,255,.05); }
+.slider-button { position: absolute; top: 0; bottom: 0; width: 50%; cursor: w-resize; }
+.slider-button-prev { left: 0; }
+.slider-button-next { right: 0; cursor: e-resize; }
+.work-slider__info { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; width: 720px; margin: 10px auto 0; }
+.work-slider__title { font-size: 12px; line-height: 1.6; }
+.work-slider__year { text-align: right; font-size: 12px; }
+
+.bracket-button { display: inline-flex; align-items: center; height: 40px; padding: 0 12px; border-left: 1px solid currentColor; border-right: 1px solid currentColor; font-size: 15px; }
+.bracket-button:hover { background: var(--wp--preset--color--white); color: var(--wp--preset--color--black); }
+.bracket-button--dark:hover { background: var(--wp--preset--color--black); color: var(--wp--preset--color--white); }/* --- Module heads --- */
+.module-head { display: flex; justify-content: space-between; align-items: baseline; padding: 0 15px; }
+.module-title { font-size: 40px; font-weight: 700; line-height: 1.1; }
+.module-link { font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* --- Collaboration --- */
+.collab-module { padding: 14px 0 60px; }
+.collab-module__figure { width: 550px; margin: 16px auto 34px; }
+.collab-module__caption { display: flex; justify-content: space-between; padding-bottom: 7px; font-size: 12px; }
+.collab-module__figure img { width: 550px; height: 690px; object-fit: cover; }
+
+/* --- Films --- */
+.film-module { padding: 70px 0 60px; }
+.film-grid { display: grid; grid-template-columns: repeat(3, 1fr); padding: 6px 15px 0; }
+.film-item__thumb { width: 350px; height: 230px; margin: 0 auto 70px; overflow: hidden; }
+.film-item__thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.film-item:hover img { transform: scale(1.04); }
+.film-item__meta { display: flex; justify-content: space-between; align-items: flex-end; height: 34px; padding: 0 0 4px 8px; border-left: 1px solid #fff; font-size: 12px; }
+.film-item:last-child .film-item__meta { border-right: 1px solid #fff; padding-right: 0; }
+
+/* --- Footer --- */
+.site-footer { display: grid; grid-template-columns: 556px 300px 300px 1fr; gap: 0; padding: 50px 15px 60px; font-size: 12px; line-height: 1.2; }
+.site-footer h3 { margin-bottom: 18px; font-size: 24px; font-weight: 400; text-transform: uppercase; }
+.footer-col--about p { max-width: 520px; margin-bottom: 18px; }
+.credits dt { margin-top: 14px; }
+.footer-col a:hover { text-decoration: underline; }
+.footer-col--logo { padding-top: 0; }
+.footer-logo { display: block; font-family: "Unbounded", sans-serif; font-weight: 800; font-size: 68px; line-height: 1; letter-spacing: .02em; color: #fff; margin-bottom: 12px; }
+
+/* --- Newsletter popup --- */
+.newsletter-popup { position: fixed; right: 20px; bottom: 20px; z-index: 1000; width: 534px; height: 365px; padding: 14px 15px; background: var(--wp--preset--color--white); color: var(--wp--preset--color--black); }
+.newsletter-popup__close { position: absolute; top: 14px; right: 14px; }
+.newsletter-popup__form h2 { font-size: 40px; font-weight: 700; line-height: .92; margin-bottom: 26px; }
+.newsletter-popup__form input { display: block; width: 100%; margin-bottom: 18px; padding: 6px 0; border-bottom: 1px solid var(--wp--preset--color--black); font-size: 15px; outline: none; }
+.newsletter-popup__form input::placeholder { color: #a9a6a0; }
+.newsletter-popup__form .center { margin-top: 82px; }
+.newsletter-popup__done { font-size: 13px; }
