@@ -108,9 +108,7 @@ button, input { font: inherit; color: inherit; }
 .product-card { padding: 0 15px; }
 .product-card__image { height: 402px; background: var(--color-wall); overflow: hidden; }
 .product-card__image .bgimg { position: absolute; inset: 0; }
-.hover-image { opacity: 0; transition: opacity .3s; }
 .product-card__link:hover { opacity: 1; }
-.product-card__link:hover .hover-image { opacity: 1; }
 .image-label {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   padding: 2px 12px; border: 1px solid var(--color-primary); background: #fff; font-size: 12.5px; white-space: nowrap;
