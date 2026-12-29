@@ -39,8 +39,6 @@ Libre Caslon Text
     Copyright 2012 The Libre Caslon Text Project Authors (https://github.com/impallari/Libre-Caslon-Text)
 Libre Franklin
     Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)
-Lora
-    Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
 Newsreader
     Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
 Noto Sans Symbols, Noto Sans Symbols 2
