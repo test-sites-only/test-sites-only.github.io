@@ -117,7 +117,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .feature-lead { max-width: 540px; font-weight: 500; }
 .outline-button { align-self: flex-start; padding: 6px 8px; border: 1px solid currentColor; text-transform: uppercase; font-weight: 600; }
 .outline-button:hover { background: #fff; color: #000; }
-.feature-poster img { width: 470px; height: 654px; display: block; }
+.feature-poster img { width: 470px; height: 654px; display: block; object-fit: cover; object-position: top; }
 
 /* ---------- agenda + actualités ---------- */
 .news-block { padding-top: 40px; padding-bottom: 70px; align-items: start; }
