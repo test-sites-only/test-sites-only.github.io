@@ -1,7 +1,6 @@
 /** Slow Light: theme base.css
  *  Section styles prefixed rl- ; colour scheme tokens on :root (scheme-1 only)
  */
-@font-face { font-family: "Newsreader"; src: url("../fonts/newsreader-300-500.woff2") format("woff2"); font-weight: 300 500; font-style: normal; font-display: swap; }
 @font-face { font-family: "Inter Tight"; src: url("../fonts/inter-tight-400-500.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
 
 :root {
@@ -10,7 +9,7 @@
   --color-foreground-strong: 42 41 38;
   --color-border: 160 156 148;
   --font-body--family: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
-  --font-heading--family: "Newsreader", Georgia, serif;
+  --font-heading--family: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --page-margin: 24px;
   --nav-height: 32px;
   --intro-height: 367px;
@@ -54,8 +53,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   position: fixed; top: 0; left: 0; right: 0; z-index: 0;
   height: var(--intro-height);
   display: grid; grid-template-columns: 782px 1fr; grid-template-rows: 148px 148px;
-  padding: 48px var(--page-margin) 0;
-  font-family: var(--font-heading--family); font-weight: 400; font-variation-settings: "opsz" 72;
+  padding: 24px var(--page-margin) 0;
+  font-family: var(--font-heading--family); font-weight: 400;
   font-size: 188px; line-height: .78; letter-spacing: -.035em;
   color: rgb(var(--color-foreground));
   transition: opacity .4s;

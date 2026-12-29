@@ -1,5 +1,5 @@
-@font-face{font-family:"EB Garamond";src:url(../fonts/eb-garamond-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"EB Garamond";src:url(../fonts/eb-garamond-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Zalando Sans Expanded";src:url(../fonts/zalando-sans-expanded-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Zalando Sans Expanded";src:url(../fonts/zalando-sans-expanded-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:Arimo;src:url(../fonts/arimo-var.woff2) format("woff2");font-weight:400 700;font-display:swap}
 *,*:before,*:after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -25,7 +25,7 @@ img{display:block;max-width:100%}
 .Route-panel-inner{position:relative;height:100%;padding:40px 60px}
 .Route-map{width:100%;height:500px}
 .Route-map circle{fill:#111}
-.Route-note{font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:22px}
+.Route-note{font-family:"Zalando Sans Expanded",Arial,sans-serif;font-style:italic;font-size:22px}
 .Route-close{position:absolute;top:16px;right:16px;font-size:13px;text-transform:uppercase;border-bottom:1px solid}
 
 /* Place rows */
@@ -39,15 +39,15 @@ img{display:block;max-width:100%}
 .Place-row--reverse .Place-image{border-right:0;border-left:1px solid #111}
 .Place-image img{height:207px;width:auto;object-fit:cover;filter:saturate(.9)}
 .Place-marquee{flex:1 1 auto;min-width:0;overflow:hidden;display:flex;align-items:center}
-.Place-marquee h1{font-family:"EB Garamond",Georgia,serif;font-weight:400;font-size:124px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
-.Place-marquee span{display:inline-block;padding-left:28px;animation:drift 60s linear infinite}
+.Place-marquee h1{font-family:"Zalando Sans Expanded",Arial,sans-serif;font-weight:400;font-size:124px;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.Place-marquee span{display:inline-block;padding-left:28px;animation:drift 86s linear infinite}
 .Place-row--reverse .Place-marquee span{animation-direction:reverse}
 .Place-row:hover .Place-marquee span{animation-play-state:paused;font-style:italic}
 @keyframes drift{to{transform:translateX(-50%)}}
 
 /* Scattered photos and place names */
 .Pile-photo{position:absolute;display:block;height:auto;transform-origin:50% 50%}
-.Pile-word{position:absolute;font-family:"EB Garamond",Georgia,serif;font-size:52px;line-height:1;white-space:nowrap;transform-origin:50% 50%}
+.Pile-word{position:absolute;font-family:"Zalando Sans Expanded",Arial,sans-serif;font-size:52px;line-height:1;white-space:nowrap;transform-origin:50% 50%}
 .Pile{position:relative;height:860px;overflow:hidden;border-bottom:1px solid #111}
 .Pile-floor{position:absolute;inset:0}
 
@@ -59,7 +59,7 @@ img{display:block;max-width:100%}
 .is-drawer-open .Drawer-chevron{transform:rotate(180deg)}
 .Drawer-content{display:flex;height:calc(100vh - 48px)}
 .Drawer-colOne{flex:1 1 50%;padding:36px 16px;border-right:1px solid #111;overflow-y:auto;font-size:15.5px;line-height:1.2}
-.Drawer-colOne h2{font-family:"EB Garamond",Georgia,serif;font-weight:400;font-size:34px;line-height:1.1;text-transform:uppercase;margin-bottom:44px}
+.Drawer-colOne h2{font-family:"Zalando Sans Expanded",Arial,sans-serif;font-weight:400;font-size:34px;line-height:1.1;text-transform:uppercase;margin-bottom:44px}
 .Drawer-colOne p{max-width:690px;margin-bottom:30px}
 .Drawer-colTwo{flex:1 1 50%;padding:16px}
 .Drawer-colTwo img{width:100%;height:460px;object-fit:cover}
